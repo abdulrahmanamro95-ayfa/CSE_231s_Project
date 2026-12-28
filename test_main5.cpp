@@ -1,3 +1,5 @@
+// this test is written by Yousef Mohammed
+// this test is for multiplication and power operations
 #include "Matrix1.h"
 int main() {
     matrix a, b, res;
