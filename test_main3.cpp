@@ -1,6 +1,7 @@
  // Compute inverse via Gauss-Jordan elimination
 // Matrix Inverse (I) & Matrix Division (/)
 // Auto-test using shared Matrix1.h (no cin required)
+// this test is written by Mohammed Bobikir
 #include "Matrix1.h"
 
 int main() {
