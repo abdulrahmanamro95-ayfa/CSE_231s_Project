@@ -1,4 +1,5 @@
 // test_main1 which teests the readPart, isValidMatrix, and printMatrix functions of the matrix class
+// this test is written by Abdulrahman Amro
 #include "Matrix1.h"
     int main() {
         matrix m;
